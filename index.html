@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard - To-Do App</title>
+  <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">📝 To-Do App</div>
+    <nav class="nav-links">
+      <a href="signin.html" class="sign-in-btn">Logout</a>
+    </nav>
+    
+  </header>
+
+  <main class="dashboard">
+    <h2>Welcome Back 👋</h2>
+
+   <div class="task-input">
+    <input type="text" id="taskInput" placeholder="Enter a new Task...">
+    <input type="time" name="" id="taskTime">
+    <button onclick="addTask()">Add</button>
+   </div>
+
+    <ul id="taskList"></ul>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
